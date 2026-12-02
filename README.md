@@ -2,31 +2,38 @@
 
 <h2>🙂 About Me</h2>
 
-<p>I'm a Machine Learning Researcher with a deep love for machine learning and a fascination with understanding how these algorithms work. To me, machine learning is a form of art; capturing the intricate ways we think, perceive, and learn and mapping it all into mathematical representations is truly beautiful and inspiring.</p>
+I'm pursuing an MSc in Signal Processing and Machine Learning at Nanyang Technological University (NTU), Singapore. My master's research explores how depth measurements and surface geometry can improve indoor 3D reconstruction with Gaussian splatting.
 
-<p>Research Interests: </p>
-<p>3D generation/spatial intelligence, Image/Video generation, Multimodality, Probabilistic Machine Learning</p>
+[Personal website](https://omar-ntu.github.io/)
+
+<h3>Research Interests</h3>
+
+- 3D reconstruction and spatial reasoning
+- Image and video generation
+- Reinforcement learning
 
 <h2>🎓 Education</h2>
 
 - <b>Nanyang Technological University, Singapore</b>
-  - Master of Science, Signal Processing and Machine Learning
+  - Master of Science, Signal Processing and Machine Learning (expected December 2026)
 - <b>Nanyang Technological University, Singapore</b>
   - Bachelor of Engineering (Honours) in Electrical and Electronic Engineering
   - Specialising in Data Analysis and Machine Learning
 
 <h2>💼 Internship Experience</h2>
 
-- <b>Evooq Pte. Ltd. </b>
-  - AI Engineer Intern
-- <b>Panasonic</b>
-  - AI Deep Learning Software Developer Intern
+- <b>HTX (Home Team Science &amp; Technology Agency)</b>
+  - Vision AI R&amp;D Intern (November 2026 – present)
+- <b>Evooq Pte. Ltd.</b>
+  - AI Engineer Intern (January–April 2024)
+- <b>Panasonic R&amp;D Centre Singapore</b>
+  - AI Deep Learning Software Developer Intern (May–December 2023)
 
 <h2>🤖 Machine Learning Projects</h2>
 
-- [Indoor Room Mapping](https://github.com/omar-ntu/indoor_room_mapping)
-- Personal Project: [Video VAE for Latent Video Compression](https://github.com/omar-ntu/Personal-Projects/tree/main/VideoVAE)
-- Personal Project: [3D Point Cloud Completion using a Diffusion Model](https://github.com/omar-ntu/PointCloudCompletion/tree/main)
+- [Indoor Room Mapping](https://github.com/omar-ntu/indoor_room_mapping) combines colour and depth measurements to map indoor spaces and uses 3D Gaussian splatting to render new viewpoints.
+- [Video Compression with Variational Autoencoders](https://github.com/omar-ntu/Personal-Projects/tree/main/VideoVAE) compares frame-by-frame and whole-clip compression in PyTorch.
+- [3D Point Cloud Completion](https://github.com/omar-ntu/PointCloudCompletion) uses conditional latent diffusion to recover missing geometry from partial point clouds.
 - [Financial Sentiment Classification using FinBERT](https://github.com/omar-ntu/CentralBankPolicy_SentimentClassification)
 - Recommendation System for NTU Aptitude-Based Admissions (ABA) applicants
   - Undergraduate Final Year Project
