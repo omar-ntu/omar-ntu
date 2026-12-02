@@ -9,7 +9,7 @@ I'm pursuing an MSc in Signal Processing and Machine Learning at Nanyang Technol
 <h3>Research Interests</h3>
 
 - 3D reconstruction and spatial reasoning
-- Image and video generation
+- World models
 - Reinforcement learning
 
 <h2>🎓 Education</h2>
